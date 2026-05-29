@@ -1,0 +1,42 @@
+{
+  "1274C555-9505-4422-96F7-8E5F98749F14" : {
+    "objectMetadataList" : [
+      [
+        "1274C555-9505-4422-96F7-8E5F98749F14",
+        "Root",
+        "Moon_1",
+        "geom"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "1274C555-9505-4422-96F7-8E5F98749F14",
+        "Root",
+        "Timeline"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "1274C555-9505-4422-96F7-8E5F98749F14",
+        "Root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "1274C555-9505-4422-96F7-8E5F98749F14",
+        "Root",
+        "moom_1"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  }
+}
